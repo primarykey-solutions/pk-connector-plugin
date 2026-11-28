@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pk-connector": {
+      "type": "http",
+      "url": "https://qb.primarykey.app/mcp"
+    }
+  }
+}

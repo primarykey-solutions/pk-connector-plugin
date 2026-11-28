@@ -1,0 +1,9 @@
+{
+  "name": "pk-connector",
+  "displayName": "PK Connector",
+  "version": "0.1.0",
+  "description": "Ask Claude about your Quickbase apps in plain words, using your own Quickbase access. Adds the PK Connector connector and skills for reading data, working with big tables and totals, and writing back with confirmation.",
+  "author": { "name": "Primary Key Solutions, LLC", "url": "https://qb.primarykey.app" },
+  "license": "MIT",
+  "privacyPolicyUrl": "https://qb.primarykey.app/docs/control-and-trust/privacy-policy"
+}
